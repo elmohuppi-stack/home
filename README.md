@@ -31,6 +31,7 @@ hinzufügt, ergänzt sie auch in dieser Liste.
 - `Makefile` – lokale Startbefehle und `make deploy`
 - `docs/elmarhepp-root-deployment.md` – nginx, TLS und Deploy-Pfad dieser Seite
 - `docs/elmarhepp-root.nginx.conf` – Kopie der Server-Konfiguration
+- `docs/AGENTENREGELN.md` – Arbeitsregeln für KI-Agenten auf dem Server
 
 ## Lokal starten
 
