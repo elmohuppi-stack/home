@@ -150,5 +150,15 @@
     "status": "im Aufbau",
     "added": "2026-12-01",
     "description": "Unser Familienarchiv mit Fotos aus 20 Jahren – Alben ansehen, Texte und Tagebuch schreiben, Herzen vergeben. Nur für die Familie."
+  },
+  {
+    "name": "Spielesammlung",
+    "url": "https://games.elmarhepp.de/",
+    "icon": "🎮",
+    "category": "Lernen & Spiel",
+    "access": "öffentlich",
+    "status": "live",
+    "added": "2026-12-06",
+    "description": "Kleine HTML-Spiele direkt im Browser – Asteroiden-Abwehr, Fruchtfusion, Snake und mehr."
   }
 ]
