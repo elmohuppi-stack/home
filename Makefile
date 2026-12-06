@@ -31,7 +31,7 @@ generate:
 
 build: generate
 	@echo "Build abgeschlossen – alle statischen Dateien sind bereit."
-	@echo "  index.html, styles.css, impressum.html, datenschutz.html, app.js, favicon.svg"
+	@echo "  index.html, projects.json, projects.js, styles.css, impressum.html, datenschutz.html, app.js, favicon.svg"
 	@echo ""
 	@echo "Zum lokalen Testen:  make serve   (oder make dev für Server + Browser)"
 	@echo "Zum Deployen:        make deploy  (DEPLOY_HOST muss gesetzt sein)"

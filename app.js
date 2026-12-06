@@ -30,6 +30,7 @@
     if (toggle) {
       toggle.setAttribute("aria-pressed", String(isLightTheme));
       toggle.setAttribute("aria-label", `Zu ${nextThemeLabel} wechseln`);
+      toggle.setAttribute("title", `Zu ${nextThemeLabel} wechseln`);
     }
 
     if (toggleLabel) {

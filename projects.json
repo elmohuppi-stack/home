@@ -1,0 +1,154 @@
+[
+  {
+    "name": "Finanzen",
+    "url": "https://finanzen.elmarhepp.de/",
+    "icon": "💶",
+    "category": "Alltag",
+    "access": "öffentlich",
+    "status": "live",
+    "added": "2026-04-07",
+    "description": "Übersicht und Tools rund um finanzielle Themen."
+  },
+  {
+    "name": "Benzin",
+    "url": "https://benzin.elmarhepp.de/",
+    "icon": "⛽",
+    "category": "Alltag",
+    "access": "öffentlich",
+    "status": "live",
+    "added": "2026-04-07",
+    "description": "Schneller Zugriff auf Infos und Auswertungen zum Thema Spritpreise."
+  },
+  {
+    "name": "Elmo Scanner",
+    "url": "https://elmo-scanner.elmarhepp.de/",
+    "icon": "📷",
+    "category": "Tools",
+    "access": "öffentlich",
+    "status": "live",
+    "added": "2026-04-07",
+    "description": "Scanner-Projekt mit direktem Einstieg und schneller Nutzung."
+  },
+  {
+    "name": "Wetter",
+    "url": "https://wetter.elmarhepp.de/",
+    "icon": "🌤️",
+    "category": "Alltag",
+    "access": "öffentlich",
+    "status": "live",
+    "added": "2026-04-17",
+    "description": "Aktuelle Wetterdaten, Vorhersagen und nützliche Wetterinformationen."
+  },
+  {
+    "name": "Mathe Quiz",
+    "url": "https://mathe-quiz.elmarhepp.de/",
+    "icon": "🧮",
+    "category": "Lernen & Spiel",
+    "access": "öffentlich",
+    "status": "live",
+    "added": "2026-04-25",
+    "description": "Kurze Matheaufgaben, spielerische Übungen und direkter Einstieg ins Quiz."
+  },
+  {
+    "name": "Mediathek",
+    "url": "https://mediathek.elmarhepp.de/",
+    "icon": "🎬",
+    "category": "Freizeit & Reisen",
+    "access": "öffentlich",
+    "status": "live",
+    "added": "2026-05-09",
+    "description": "Mediensammlung mit Filmen, Serien und weiteren Inhalten zum Stöbern und Entdecken."
+  },
+  {
+    "name": "SARI-Dashboard",
+    "url": "https://sari.elmarhepp.de/",
+    "icon": "🏥",
+    "category": "Daten & Analyse",
+    "access": "öffentlich",
+    "status": "live",
+    "added": "2026-05-10",
+    "description": "Visualisiert die Hospitalisierungsinzidenz schwerer akuter Atemwegsinfektionen (SARI) in Deutschland. Datenquelle: RKI."
+  },
+  {
+    "name": "Umami Analytics",
+    "url": "https://umami.elmarhepp.de/",
+    "icon": "📊",
+    "category": "Daten & Analyse",
+    "access": "Anmeldung",
+    "status": "live",
+    "added": "2026-05-10",
+    "description": "Webbasierte Besucherstatistik und Analyse für meine Projekte – datenschutzfreundlich und selbst gehostet."
+  },
+  {
+    "name": "Knora",
+    "url": "https://knora.elmarhepp.de/",
+    "icon": "🧠",
+    "category": "Wissen",
+    "access": "öffentlich",
+    "status": "live",
+    "added": "2026-06-05",
+    "description": "Schlanke Web-App, die Dokumente, Webseiten und YouTube-Videos in eine durchsuchbare Wissensdatenbank verwandelt."
+  },
+  {
+    "name": "Pick the Place",
+    "url": "https://pick-the-place.elmarhepp.de/",
+    "icon": "📍",
+    "category": "Tools",
+    "access": "öffentlich",
+    "status": "live",
+    "added": "2026-07-02",
+    "description": "Veranstaltungsorte vorschlagen und gemeinsam abstimmen – ideal für die Planung mit Kollegen."
+  },
+  {
+    "name": "Bettina Wiki",
+    "url": "bettina-wiki/index.html",
+    "download": "bettina-wiki.html",
+    "linkLabel": "Wiki herunterladen ⬇",
+    "icon": "📖",
+    "category": "Wissen",
+    "access": "Download",
+    "status": "live",
+    "added": "2026-07-09",
+    "description": "Portables, browser-basiertes Wiki mit Autosave, Volltextsuche und Markdown-Editor. Läuft ohne Installation – HTML-Datei doppelklicken und loslegen."
+  },
+  {
+    "name": "Wandervogel",
+    "url": "https://wandervogel.elmarhepp.de/",
+    "icon": "🥾",
+    "category": "Freizeit & Reisen",
+    "access": "öffentlich",
+    "status": "live",
+    "added": "2026-08-08",
+    "description": "Wander- und Radtouren direkt in der Karte planen – mit echten Wanderwegen, Wegpunkten, GPX-Import und Höhenprofil."
+  },
+  {
+    "name": "prowiki",
+    "url": "https://prowiki.elmarhepp.de/",
+    "icon": "🧠",
+    "category": "Wissen",
+    "access": "öffentlich",
+    "status": "live",
+    "added": "2026-08-16",
+    "description": "Aus Videos, Dokumenten und Webseiten wird ein durchsuchbares, befragbares Wiki – mit Volltext- und Vektorsuche, RAG-Chat mit Quellen und automatisch verlinkten Artikeln. Nachfolger von Knora."
+  },
+  {
+    "name": "London 2027",
+    "url": "https://london.elmarhepp.de/",
+    "icon": "🇬🇧",
+    "category": "Familie",
+    "access": "öffentlich",
+    "status": "live",
+    "added": "2026-11-29",
+    "description": "Familien-Reiseführer fürs Handy – mit Tagesplänen, Museumsführern, Orten, Restaurants und Infos zu Verkehr und Einreise. Läuft nach dem ersten Öffnen auch offline."
+  },
+  {
+    "name": "Familienalbum",
+    "url": "https://familie.elmarhepp.de/",
+    "icon": "📸",
+    "category": "Familie",
+    "access": "Anmeldung",
+    "status": "im Aufbau",
+    "added": "2026-12-01",
+    "description": "Unser Familienarchiv mit Fotos aus 20 Jahren – Alben ansehen, Texte und Tagebuch schreiben, Herzen vergeben. Nur für die Familie."
+  }
+]

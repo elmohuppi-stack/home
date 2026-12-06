@@ -1,6 +1,6 @@
 # Deployment: `elmarhepp.de`
 
-> **Sonderfall — kein Docker.** Für sieben statische Dateien einen Container zu
+> **Sonderfall — kein Docker.** Für eine Handvoll statischer Dateien einen Container zu
 > starten wäre Aufwand ohne Gegenwert. Die Seite wird per `rsync` in ein
 > Verzeichnis kopiert und vom Host-`nginx` über die `root`-Directive
 > ausgeliefert. **Alle anderen Apps** folgen dem Standard im Repo `platform`

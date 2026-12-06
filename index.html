@@ -6,7 +6,7 @@
     <title>elmarhepp.de · Übersicht</title>
     <meta
       name="description"
-      content="Zentrale Landingpage von elmarhepp.de mit direkten Links zu Finanzen, Benzin, Wetter, Mathe Quiz, Pick the Place, Elmo Scanner, Umami Analytics, Wandervogel, prowiki, London 2027 und Familienalbum."
+      content="Zentrale Übersicht von elmarhepp.de mit allen Web-Tools und Projekten – durchsuchbar, filterbar, als Karten oder Tabelle."
     />
     <script>
       (function () {
@@ -33,367 +33,79 @@
   </head>
   <body>
     <div class="page-shell">
-      <header class="hero">
-        <p class="eyebrow">elmarhepp.de</p>
-        <h1>Der einfache Einstieg zu meinen Webprojekten.</h1>
-        <p class="hero-text">
-          Auf dieser Seite findest du meine wichtigsten Web-Tools und Projekte
-          gebündelt an einem Ort. Die Landingpage ist bewusst schlicht, schnell
-          und direkt gehalten.
-        </p>
-        <div class="hero-actions">
-          <a class="button primary" href="#projekte">Zu den Projekten</a>
-          <button
-            class="button secondary theme-toggle"
-            type="button"
-            data-theme-toggle
-            aria-pressed="false"
+      <header class="topbar">
+        <a class="brand" href="/">
+          <img src="favicon.svg" alt="" width="28" height="28" />
+          <span>elmarhepp.de</span>
+        </a>
+        <p class="topbar-tagline">Meine Web-Tools und Projekte an einem Ort.</p>
+        <button
+          class="icon-button"
+          type="button"
+          data-theme-toggle
+          aria-pressed="false"
+        >
+          <span data-theme-toggle-icon aria-hidden="true">◐</span>
+          <span class="visually-hidden" data-theme-toggle-label
+            >Theme wechseln</span
           >
-            <span
-              class="theme-toggle-icon"
-              data-theme-toggle-icon
-              aria-hidden="true"
-              >◐</span
-            >
-            <span data-theme-toggle-label>Theme wechseln</span>
-          </button>
-        </div>
+        </button>
       </header>
 
-      <main>
-        <section id="projekte" class="section">
-          <div class="section-heading">
-            <p class="eyebrow">Direktlinks</p>
-            <h2>Meine Websites</h2>
+      <main id="projekte" class="projects" data-projects>
+        <div class="toolbar" role="search">
+          <label class="search">
+            <span class="visually-hidden">Projekte durchsuchen</span>
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input
+              type="search"
+              placeholder="Suchen …"
+              autocomplete="off"
+              data-search
+            />
+            <kbd aria-hidden="true">/</kbd>
+          </label>
+
+          <label class="select">
+            <span class="visually-hidden">Sortierung</span>
+            <select data-sort>
+              <option value="added-desc">Neueste zuerst</option>
+              <option value="added-asc">Älteste zuerst</option>
+              <option value="name-asc">Name A–Z</option>
+              <option value="name-desc">Name Z–A</option>
+              <option value="category-asc">Kategorie</option>
+            </select>
+          </label>
+
+          <div class="segmented" role="group" aria-label="Ansicht">
+            <button type="button" data-view="cards" aria-pressed="true">
+              <span aria-hidden="true">▦</span> Karten
+            </button>
+            <button type="button" data-view="table" aria-pressed="false">
+              <span aria-hidden="true">☰</span> Tabelle
+            </button>
           </div>
+        </div>
 
-          <div class="cards">
-            <a
-              class="card"
-              href="https://finanzen.elmarhepp.de/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span class="icon">💶</span>
-              <h3>Finanzen</h3>
-              <p>Übersicht und Tools rund um finanzielle Themen.</p>
-              <span class="card-link">finanzen.elmarhepp.de →</span>
-            </a>
+        <div class="filter-row">
+          <div class="chips" role="group" aria-label="Kategorie" data-chips></div>
+          <p class="count" aria-live="polite" data-count>Lade Projekte …</p>
+        </div>
 
-            <a
-              class="card"
-              href="https://benzin.elmarhepp.de/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span class="icon">⛽</span>
-              <h3>Benzin</h3>
-              <p>
-                Schneller Zugriff auf Infos und Auswertungen zum Thema
-                Spritpreise.
-              </p>
-              <span class="card-link">benzin.elmarhepp.de →</span>
-            </a>
+        <div data-list></div>
 
-            <a
-              class="card"
-              href="https://elmo-scanner.elmarhepp.de/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span class="icon">📷</span>
-              <h3>Elmo Scanner</h3>
-              <p>
-                Scanner-Projekt mit direktem Einstieg und schneller Nutzung.
-              </p>
-              <span class="card-link">elmo-scanner.elmarhepp.de →</span>
-            </a>
-
-            <a
-              class="card"
-              href="https://wetter.elmarhepp.de/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span class="icon">🌤️</span>
-              <h3>Wetter</h3>
-              <p>
-                Aktuelle Wetterdaten, Vorhersagen und nützliche
-                Wetterinformationen.
-              </p>
-              <span class="card-link">wetter.elmarhepp.de →</span>
-            </a>
-
-            <a
-              class="card"
-              href="https://mathe-quiz.elmarhepp.de/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span class="icon">🧮</span>
-              <h3>Mathe Quiz</h3>
-              <p>
-                Kurze Matheaufgaben, spielerische Übungen und direkter Einstieg
-                ins Quiz.
-              </p>
-              <span class="card-link">mathe-quiz.elmarhepp.de →</span>
-            </a>
-
-            <a
-              class="card"
-              href="https://pick-the-place.elmarhepp.de/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span class="icon">📍</span>
-              <h3>Pick the Place</h3>
-              <p>
-                Veranstaltungsorte vorschlagen und gemeinsam abstimmen – ideal
-                für die Planung mit Kollegen.
-              </p>
-              <span class="card-link">pick-the-place.elmarhepp.de →</span>
-            </a>
-
-            <a
-              class="card"
-              href="https://mediathek.elmarhepp.de/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span class="icon">🎬</span>
-              <h3>Mediathek</h3>
-              <p>
-                Mediensammlung mit Filmen, Serien und weiteren Inhalten zum
-                Stöbern und Entdecken.
-              </p>
-              <span class="card-link">mediathek.elmarhepp.de →</span>
-            </a>
-
-            <a
-              class="card"
-              href="https://sari.elmarhepp.de/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span class="icon">🏥</span>
-              <h3>SARI-Dashboard</h3>
-              <p>
-                Visualisiert die Hospitalisierungsinzidenz schwerer akuter
-                Atemwegsinfektionen (SARI) in Deutschland. Datenquelle: RKI.
-              </p>
-              <span class="card-link">sari.elmarhepp.de →</span>
-            </a>
-
-            <a
-              class="card"
-              href="https://umami.elmarhepp.de/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span class="icon">📊</span>
-              <h3>Umami Analytics</h3>
-              <p>
-                Webbasierte Besucherstatistik und Analyse für meine Projekte –
-                datenschutzfreundlich und selbst gehostet.
-              </p>
-              <span class="card-link">umami.elmarhepp.de →</span>
-            </a>
-
-            <a
-              class="card"
-              href="https://knora.elmarhepp.de/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span class="icon">🧠</span>
-              <h3>Knora</h3>
-              <p>
-                Knora ist eine schlanke, moderne Web-App, die Dokumente,
-                Webseiten und YouTube-Videos in eine durchsuchbare
-                Wissensdatenbank verwandelt.
-              </p>
-              <span class="card-link">knora.elmarhepp.de →</span>
-            </a>
-
-            <a
-              class="card"
-              href="bettina-wiki/index.html"
-              download="bettina-wiki.html"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span class="icon">📖</span>
-              <h3>Bettina Wiki</h3>
-              <p>
-                Ein portables, browser-basiertes Wiki mit
-                <strong>Autosave</strong>, <strong>Volltextsuche</strong> und
-                <strong>Markdown-Editor</strong>. Läuft ohne Installation –
-                einfach die HTML-Datei doppelklicken und loslegen.
-              </p>
-              <span class="card-link">wiki herunterladen ⬇</span>
-            </a>
-
-            <a
-              class="card"
-              href="https://wandervogel.elmarhepp.de/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span class="icon">🥾</span>
-              <h3>Wandervogel</h3>
-              <p>
-                Wander- und Radtouren direkt in der Karte planen – mit echten
-                Wanderwegen, Wegpunkten, GPX-Import und Höhenprofil.
-              </p>
-              <span class="card-link">wandervogel.elmarhepp.de →</span>
-            </a>
-
-            <a
-              class="card"
-              href="https://prowiki.elmarhepp.de/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span class="icon">🧠</span>
-              <h3>prowiki</h3>
-              <p>
-                Aus Videos, Dokumenten und Webseiten wird ein durchsuchbares,
-                befragbares Wiki – mit <strong>Volltext- und Vektorsuche</strong>,
-                <strong>RAG-Chat mit Quellen</strong> und automatisch verlinkten
-                Artikeln. Öffentlich oder privat, für mehrere Mandanten.
-              </p>
-              <span class="card-link">prowiki.elmarhepp.de →</span>
-            </a>
-
-            <a
-              class="card"
-              href="https://london.elmarhepp.de/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span class="icon">🇬🇧</span>
-              <h3>London 2027</h3>
-              <p>
-                Familien-Reiseführer fürs Handy – mit <strong>Tagesplänen</strong>,
-                Museumsführern, Orten, Restaurants und Infos zu Verkehr und
-                Einreise. Läuft nach dem ersten Öffnen auch <strong>offline</strong>.
-              </p>
-              <span class="card-link">london.elmarhepp.de →</span>
-            </a>
-
-            <a
-              class="card"
-              href="https://familie.elmarhepp.de/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span class="icon">📸</span>
-              <h3>Familienalbum</h3>
-              <p>
-                Unser Familienarchiv mit Fotos aus 20 Jahren – <strong>Alben</strong>
-                ansehen, Texte und Tagebuch schreiben, Herzen vergeben. Nur für
-                die Familie, nach <strong>Anmeldung</strong>.
-              </p>
-              <span class="card-link">familie.elmarhepp.de →</span>
-            </a>
-          </div>
-        </section>
-
-        <section class="section info-grid">
-          <div class="info-box">
-            <p class="eyebrow">Über diese Seite</p>
-            <h2>Kurz, übersichtlich und zentral</h2>
-            <p>
-              `elmarhepp.de` dient als Startpunkt für mehrere spezialisierte
-              Unterseiten und Projekte.
-            </p>
-            <ul>
-              <li>
-                <strong>Finanzen</strong> bündelt passende Finanz-Tools und
-                Übersichten.
-              </li>
-              <li>
-                <strong>Benzin</strong> bietet schnellen Zugriff auf Infos zu
-                Spritpreisen.
-              </li>
-              <li>
-                <strong>Elmo Scanner</strong> führt direkt in das
-                Scanner-Projekt.
-              </li>
-              <li>
-                <strong>Mathe Quiz</strong> bietet schnelle Übungen für kleine
-                und große Rechenpausen.
-              </li>
-              <li>
-                <strong>Pick the Place</strong> lässt Kollegen
-                Veranstaltungsorte vorschlagen und darüber abstimmen.
-              </li>
-              <li>
-                <strong>Mediathek</strong> bietet eine Sammlung von Filmen,
-                Serien und Medieninhalten.
-              </li>
-              <li>
-                <strong>SARI-Dashboard</strong> visualisiert die
-                Hospitalisierungsinzidenz schwerer akuter Atemwegsinfektionen
-                (SARI) in Deutschland (Datenquelle: RKI).
-              </li>
-              <li>
-                <strong>Umami Analytics</strong> bietet datenschutzfreundliche
-                Besucherstatistiken, selbst gehostet.
-              </li>
-              <li>
-                <strong>Knora</strong> ist eine schlanke, moderne Web-App, die
-                Dokumente, Webseiten und YouTube-Videos in eine durchsuchbare
-                Wissensdatenbank verwandelt – mit RAG-Chat, Wiki-Generierung und
-                Wissensgraph.
-              </li>
-              <li>
-                <strong>Bettina Wiki</strong> ist ein portables Wiki in einer
-                einzigen HTML-Datei mit Autosave, Volltextsuche und
-                Markdown-Editor – ideal für schnelle Notizen ohne Installation.
-              </li>
-              <li>
-                <strong>Wandervogel</strong> ist eine Web-App zum Planen und
-                Durchführen von Wander- und Radtouren – mit Karten-Routing über
-                echte Wanderwege, Wegpunkten, GPX-Import und Höhenprofil.
-              </li>
-              <li>
-                <strong>prowiki</strong> verwandelt die Inhalte eines
-                YouTube-Kanals, einer Redaktion oder einer Firma in ein
-                verlinktes Wiki mit Volltext- und Vektorsuche und einem RAG-Chat,
-                der Antworten mit Quellen belegt – öffentlich oder privat.
-              </li>
-              <li>
-                <strong>London 2027</strong> ist der Familien-Reiseführer für
-                unsere London-Reise im März 2027 – eine Offline-fähige Web-App
-                mit Tagesplänen, Museumsführern, Restaurants und Reise-Infos.
-              </li>
-              <li>
-                <strong>Familienalbum</strong> ist unser Familienarchiv im Web –
-                veröffentlichte Alben aus rund 20 Jahren Fotos, mit Texten und
-                Tagebuch, nur nach Anmeldung. Die Seite ist noch im Aufbau.
-              </li>
-            </ul>
-          </div>
-
-          <div class="info-box accent">
-            <p class="eyebrow">Deployment</p>
-            <h2>Bereit für Hetzner</h2>
-            <p>
-              Die Seite bleibt bewusst statisch und leichtgewichtig. Damit passt
-              sie gut zu deinem Hetzner-Multi-App-Setup mit zentralem `nginx`,
-              Subdomains und HTTPS.
-            </p>
-            <p class="small-note">
-              Die Vorlage dafür liegt bereits in
-              `docs/hetzner-multi-app-template.md`.
-            </p>
-          </div>
-        </section>
+        <noscript>
+          <p class="empty">
+            Die Projektliste braucht JavaScript. Direkt zu
+            <a href="https://prowiki.elmarhepp.de/">prowiki</a>,
+            <a href="https://finanzen.elmarhepp.de/">Finanzen</a>,
+            <a href="https://wetter.elmarhepp.de/">Wetter</a> …
+          </p>
+        </noscript>
       </main>
 
       <footer class="footer">
-        <p>© 2026 elmarhepp.de · Schlicht, schnell und direkt.</p>
+        <p>© 2026 elmarhepp.de</p>
         <div class="footer-links">
           <a href="/impressum">Impressum</a>
           <a href="/datenschutz">Datenschutz</a>
@@ -402,5 +114,6 @@
     </div>
     <script src="legal-config.js"></script>
     <script src="app.js" defer></script>
+    <script src="projects.js" defer></script>
   </body>
 </html>

@@ -1,27 +1,44 @@
 # elmarhepp.de Landingpage
 
-Schlichte statische Landingpage für `elmarhepp.de` mit Verlinkungen zu:
+Statische Landingpage für `elmarhepp.de`. Die Projektliste steht nicht mehr im
+HTML, sondern in **`projects.json`**; `projects.js` rendert sie im Browser als
+Karten oder Tabelle, mit Suche, Kategorie-Filter und Sortierung. Ein Backend ist
+dafür nicht nötig — die Seite bleibt ein Verzeichnis voller Dateien hinter nginx.
 
-- `https://finanzen.elmarhepp.de/`
-- `https://benzin.elmarhepp.de/`
-- `https://elmo-scanner.elmarhepp.de/`
-- `https://wetter.elmarhepp.de/`
-- `https://mathe-quiz.elmarhepp.de/`
-- `https://pick-the-place.elmarhepp.de/`
-- `https://mediathek.elmarhepp.de/`
-- `https://sari.elmarhepp.de/`
-- `https://umami.elmarhepp.de/`
-- `https://knora.elmarhepp.de/`
-- `bettina-wiki/index.html` (Bettina Wiki – portable Einzeldatei)
-- `https://wandervogel.elmarhepp.de/` (Wandervogel – Wander- und Radtouren planen)
-- `https://prowiki.elmarhepp.de/` (ProWiki – Nachfolger von Knora)
+## Neues Projekt hinzufügen
 
-Die Reihenfolge hier folgt den Karten in `index.html`. Wer dort eine Karte
-hinzufügt, ergänzt sie auch in dieser Liste.
+Nur einen Eintrag in `projects.json` ergänzen, sonst nichts:
+
+```json
+{
+  "name": "Beispiel",
+  "url": "https://beispiel.elmarhepp.de/",
+  "icon": "🧪",
+  "category": "Tools",
+  "access": "öffentlich",
+  "status": "live",
+  "added": "2026-12-06",
+  "description": "Ein Satz, worum es geht."
+}
+```
+
+| Feld | Bedeutung |
+|---|---|
+| `category` | Filter-Chip; neue Werte erscheinen automatisch. Bisher: Alltag, Daten & Analyse, Familie, Freizeit & Reisen, Lernen & Spiel, Tools, Wissen |
+| `access` | `öffentlich`, `Anmeldung` oder `Download` — alles außer `öffentlich` wird als Badge gezeigt |
+| `status` | `live` oder z. B. `im Aufbau` — alles außer `live` wird als Badge gezeigt |
+| `added` | ISO-Datum, Grundlage für „Neueste zuerst“ |
+| `download`, `linkLabel` | optional, nur für Dateien wie das Bettina Wiki |
+
+Suche und Kategorie stehen im URL-Query und sind damit teilbar, z. B.
+`https://elmarhepp.de/?kategorie=Wissen`. Ansicht und Sortierung merkt sich der
+Browser. `/` springt in die Suche.
 
 ## Dateien
 
-- `index.html` – Startseite
+- `index.html` – Startseite (Gerüst: Kopfzeile, Werkzeugleiste)
+- `projects.json` – alle Projekte, die einzige Stelle zum Pflegen
+- `projects.js` – Karten-/Tabellenansicht, Suche, Filter, Sortierung
 - `styles.css` – Styling
 - `impressum.html` – Impressum
 - `datenschutz.html` – Datenschutz
