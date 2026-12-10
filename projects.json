@@ -90,16 +90,6 @@
     "description": "Schlanke Web-App, die Dokumente, Webseiten und YouTube-Videos in eine durchsuchbare Wissensdatenbank verwandelt."
   },
   {
-    "name": "Pick the Place",
-    "url": "https://pick-the-place.elmarhepp.de/",
-    "icon": "📍",
-    "category": "Tools",
-    "access": "öffentlich",
-    "status": "live",
-    "added": "2026-07-02",
-    "description": "Veranstaltungsorte vorschlagen und gemeinsam abstimmen – ideal für die Planung mit Kollegen."
-  },
-  {
     "name": "Bettina Wiki",
     "url": "bettina-wiki/index.html",
     "download": "bettina-wiki.html",
