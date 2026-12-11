@@ -150,5 +150,15 @@
     "status": "live",
     "added": "2026-12-06",
     "description": "Kleine HTML-Spiele direkt im Browser – Asteroiden-Abwehr, Fruchtfusion, Snake und mehr."
+  },
+  {
+    "name": "Science & Fun",
+    "url": "https://science.elmarhepp.de/",
+    "icon": "🔬",
+    "category": "Lernen & Spiel",
+    "access": "öffentlich",
+    "status": "live",
+    "added": "2026-12-11",
+    "description": "Wissenschaft zum Ausprobieren in 3D – das Sonnensystem mit echten Planetenpositionen und das Periodensystem mit Chemie-Werkbank."
   }
 ]
