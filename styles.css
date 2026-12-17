@@ -147,11 +147,18 @@ h3 {
   color: var(--text);
   font: inherit;
   font-size: 1.05rem;
+  text-decoration: none;
   cursor: pointer;
 }
 
 .icon-button:hover {
   border-color: var(--accent);
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 /* --- Werkzeugleiste -------------------------------------------------- */
