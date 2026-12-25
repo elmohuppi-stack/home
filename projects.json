@@ -160,5 +160,15 @@
     "status": "live",
     "added": "2026-12-11",
     "description": "Wissenschaft zum Ausprobieren in 3D – das Sonnensystem mit echten Planetenpositionen und das Periodensystem mit Chemie-Werkbank."
+  },
+  {
+    "name": "Weltgeschichte",
+    "url": "https://weltgeschichte.elmarhepp.de/",
+    "icon": "🏛️",
+    "category": "Wissen",
+    "access": "öffentlich",
+    "status": "im Aufbau",
+    "added": "2026-12-25",
+    "description": "Erzählerische Essays über Menschheitsgeschichte, Ideen und historische Deutungen – von der Frühgeschichte bis zur Neuzeit."
   }
 ]
